@@ -117,7 +117,7 @@
             <div class="day-row">
                 <span class="day">Terça-feira, 8 de dezembro</span>
                 <div class="pills">
-                    <a href="session-3.html" class="current" aria-current="page"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial Data Analysis and Mining</span></a>
+                    <a href="session-3.html" class="current" aria-current="page"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Spatial Networks, Mobility and Geocoding</span></a>
                     <a href="session-4.html"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial Data Engineering: Data Cubes, Modeling and Quality</span></a>
                     <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban Analytics and Spatial Inequality</span></a>
                 </div>
@@ -134,7 +134,7 @@
         <section class="session" id="session-3">
             <div class="session-header">
                 <div class="label">Sessão 3</div>
-                <h3>Geospatial Data Analysis and Mining</h3>
+                <h3>Spatial Networks, Mobility and Geocoding</h3>
                 <div class="when">Terça-feira, 8 de dezembro · 08:00 – 09:30</div>
             </div>
             <ul class="papers">
@@ -174,15 +174,15 @@
                         </details>
                     </div>
                 </li>
-                <!-- [117] -->
-                <li class="paper" id="paper-117">
+                <!-- [188] -->
+                <li class="paper" id="paper-188">
                     <span class="time">08:45</span>
                     <div class="body">
-                        <div class="title">Multi-Document Question Answering Approach for the Queimadas Program Based on LLMs, RAG, and XAI</div>
-                        <div class="authors">Maria Cruz <span class="inst">(INPE)</span>, Valdivino Júnior <span class="inst">(INPE)</span></div>
+                        <div class="title">Machine Learning Flood Risk Assessment at Street Level: A Graph Embedding Approach in the Tamanduatei River Watershed</div>
+                        <div class="authors">André Sousa <span class="inst">(INPE)</span></div>
                         <details>
                             <summary>Resumo</summary>
-                            <p>The Brazilian National Institute for Space Research (INPE) publishes monthly InfoQueima bulletins with information on fire hotspots and burned areas. Answering questions that require information from this collection involves locating and consolidating evidence across technical documents. This study presents QAFire, a multi-document question answering (QA) approach based on Retrieval-Augmented Generation (RAG) for the twelve InfoQueima bulletins published in 2024. The pipeline combines dense and lexical retrieval, month-specific indexes, geographical routing, question-type filtering, and Cross-Encoder reranking. A dataset of 1,102 question-answer records was automatically generated from official table values using Python and pandas, then reviewed to remove ambiguous cases. Five Large Language Models (LLMs) were evaluated on the same document collection and dataset, without fine-tuning. Qwen3-4B achieved 90.56% precision, 94.53% recall, and a mean per-question F1-score of 90.54%, while Llama-3.1-8B achieved 93.19% precision and the lowest field-level hallucination rate (2.48%). The revised hallucination measure adapts RAGAS Faithfulness to the task&#x27;s structured factual fields: it checks the month, geographical location, and hotspot count stated in an answer against the values reported in the official tables. Segment-level SHapley Additive exPlanations (SHAP) were also used to analyze the question and seven retrieved passages for Qwen3-4B and Llama-3.1-8B. The results demonstrate how multi-document retrieval, factual evaluation, and explainability can be combined in a QA approach for environmental information.</p>
+                            <p>Urban flooding threatens infrastructure and public safety, yet conventional hydrological models are computationally demanding and rarely resolve individual streets. This paper presents a graph machine learning model for street-level flood susceptibility in the Tamanduateí River Watershed, São Paulo. Street segments form a road-network graph enriched with Node2Vec embeddings and terrain features (Topographic Wetness Index, slope, distance to river). A CatBoost classifier, trained with spatial cross-validation to limit data leakage, achieves a ROC AUC of 0.69 on an unseen microbasin.</p>
                         </details>
                     </div>
                 </li>
