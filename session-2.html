@@ -110,8 +110,8 @@
             <div class="day-row">
                 <span class="day">Monday, December 7</span>
                 <div class="pills">
-                    <a href="session-1.html"><strong>Session 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
-                    <a href="session-2.html" class="current" aria-current="page"><strong>Session 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
+                    <a href="session-1.html"><strong>Session 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
+                    <a href="session-2.html" class="current" aria-current="page"><strong>Session 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
                 </div>
             </div>
             <div class="day-row">
@@ -134,55 +134,55 @@
         <section class="session" id="session-2">
             <div class="session-header">
                 <div class="label">Session 2</div>
-                <h3>Remote Sensing Image Analysis: Product Calibration and Validation</h3>
+                <h3>Remote Sensing Image Analysis: Land Cover, Forests and Fire</h3>
                 <div class="when">Monday, December 7 · 13:00 – 14:30</div>
             </div>
             <ul class="papers">
-                <!-- [89] -->
-                <li class="paper" id="paper-89">
+                <!-- [19] -->
+                <li class="paper" id="paper-19">
                     <span class="time">13:00</span>
                     <div class="body">
-                        <div class="title">Validation of the DescrEVE Fogo Event Model Using Consolidated Burned Area Data</div>
-                        <div class="authors">Leonidas de Melo <span class="inst">(INPE)</span>, William Silva <span class="inst">(INPE)</span>, Matheus Sales <span class="inst">(INPE)</span>, Rodrigo Santana <span class="inst">(ITA)</span>, Fabrício Galende <span class="inst">(INPE)</span>, Fabiano Morelli <span class="inst">(INPE)</span>, Adilson Cunha <span class="inst">(ITA)</span></div>
+                        <div class="title">Analysis of land use and land cover class conversion for mining tailings in Mariana (MG) using Random Forest classification and Landsat 8 images</div>
+                        <div class="authors">Andressa Penha <span class="inst">(Unicamp)</span>, Manoel Rodrigues Neto <span class="inst">(Unicamp)</span></div>
                         <details>
                             <summary>Abstract</summary>
-                            <p>DescrEVE Fogo is a methodology for modeling fire events through the spatio-temporal aggregation of point-based active fire detections (fire hotspots). This study evaluates its spatial representation using the AQ1KM burned-area product as a reference. A total of 5,512 Aqua and Terra detections were processed for the state of São Paulo in August 2024, resulting in 1,395 events, all intersecting the AQ1KM reference. The generated geometries showed 76.5% agreement with the reference (CE ), covered 62.1% of the mapped burned area (CAQ ), and achieved a Dice coefficient of 0.69. The results provide evidence of DescrEVE’s ability to model fire-event geometries spatially consistent with reference burned areas.</p>
+                            <p>This study had for objective the mapping of land use and land cover for the years of 2015 and 2016 in the region affected by the rupture of the dam of Fundão in Mariana (MG). Satellite imagery from Landsat 8 was used, processed and classified by Random Forest algorithm for mapping, as well as validation methods for the generated model, analysis tools for the results obtained and evaluation metrics. The results demonstrated that the models were robust, the values obtained in Kappa index were almost perfect and the values obtained in F1-Score indicated high classification performance. The iron oxide index highlighted areas affected by the rupture of the dam in the generated maps, indicating the efficiency of the classification by Random Forest.</p>
                         </details>
                     </div>
                 </li>
-                <!-- [184] -->
-                <li class="paper" id="paper-184">
+                <!-- [53] -->
+                <li class="paper" id="paper-53">
                     <span class="time">13:15</span>
                     <div class="body">
-                        <div class="title">Resolution-Independent LiDAR-Derived Plant Volume for Allometric Biomass Estimation in Mangrove Saplings</div>
-                        <div class="authors">Igor Antunes <span class="inst">(OceanPact)</span>, Tin Muskardin <span class="inst">(OceanPact)</span>, Andrew Macrae <span class="inst">(UFRJ)</span>, Sylvia Alqueres <span class="inst">(OceanPact)</span>, Guilherme Machado <span class="inst">(OceanPact)</span>, Geraldo Rios <span class="inst">(OceanPact)</span>, Maria Eduarda Ferreira <span class="inst">(UFRJ)</span>, João Ricardo Vidal <span class="inst">(UFRJ)</span>, Sheila da Silva <span class="inst">(UFRJ)</span></div>
+                        <div class="title">Multimodal Analysis and Spatial Generalization for Aboveground Biomass Estimation in Secondary Forests</div>
+                        <div class="authors">Roberto Paiva <span class="inst">(UEG)</span>, Manuel Ferreira <span class="inst">(UFG)</span></div>
                         <details>
                             <summary>Abstract</summary>
-                            <p>Carbon accounting in mangrove restoration needs per-plant biomass, but destructive sampling does not scale. We derive biomass from handheld-LiDAR scans of 50 harvested Avicennia schaueriana (black mangrove) saplings. Raster descriptors are normally reported in pixel units, which ties the coefficients to one pixel size; defining a plant volume in metric units removes that dependence, avoiding a theoretical five-fold underestimation when transferring the model from a 5 mm handheld raster to a 20 mm UAV raster. A log-linear model on height and volume predicts dry mass with a coefficient of determination R²_log = 0.733 and 20.1% mean absolute percentage error (MAPE) under cross-validation, comparable to destructive field protocols.</p>
+                            <p>Integrating different remote sensing data with machine learning can extend the capacity to estimate aboveground biomass (AGB) over large areas. Nevertheless, it is still necessary to understand which information effectively contributes to the models and whether the gains obtained hold in new regions. In this study, we used 460 sample units of the Brazilian National Forest Inventory (IFN-Brasil) distributed across the Amazon and the Cerrado, together with multimodal remote sensing information, to assess these questions. The ablation and interpretation experiments have shown that the modalities contribute unequally: structural variables concentrated most of the predictive information, and the combination of structural data with SAR data performed close to the complete set. However, the gain of the multimodal model relative to a linear model based on canopy height alone was small (R2 OOF = 0.427 and 0.391, respectively). Moreover, this gain did not hold when biomes or states were excluded from training, a setting in which the lower-complexity model was superior in most comparisons. The results indicate that multimodal integration can add information to AGB estimation, but that greater variable diversity and model complexity do not ensure spatial transferability.</p>
                         </details>
                     </div>
                 </li>
-                <!-- [183] -->
-                <li class="paper" id="paper-183">
+                <!-- [27] -->
+                <li class="paper" id="paper-27">
                     <span class="time">13:30</span>
                     <div class="body">
-                        <div class="title">Evaluating Spectral Fidelity in Super-Resolution Techniques</div>
-                        <div class="authors">Gesiel Lopes <span class="inst">(USP)</span>, Luiz Vicente <span class="inst">(Embrapa)</span>, Luciana Spinelli <span class="inst">(Embrapa)</span></div>
+                        <div class="title">Predicting Wildfires Within the Cerrado Biome Using Artificial Intelligence and Remote Sensing</div>
+                        <div class="authors">Mateus Fulan <span class="inst">(UFSCar)</span>, Vandoir Bourscheidt <span class="inst">(UFSCar)</span></div>
                         <details>
                             <summary>Abstract</summary>
-                            <p>Super-resolution (SR) enhances the spatial detail of satellite imagery but may compromise spectral fidelity. This study assessed the spectral consistency between Sentinel-2 imagery and its S2DR3 product at a nominal 1 m resolution over an agricultural area. Ten spectral bands were evaluated using five spectral indices (NDVI, SAVI, NDWI, EVI, and NDBI), dimensionality reduction (PCA, t-SNE, and exploratory LDA), Pixel Purity Index (PPI) endmember extraction, and linear and bilinear spectral unmixing. Radiometric distributions were examined at native pixel sizes, while spectral fidelity was assessed after aggregating S2DR3 to the 10 m reference grid. Values were retained as DN/10,000 because radiometric offsets could not be verified. The results showed a mean spectral angle of 1.9620° and an RMSE of 0.012244, while the first two reference-derived principal components explained 97.15% of the variance. PPI yielded three zero-vote candidates, limiting endmember interpretation, whereas bilinear unmixing reduced some fitting residuals without improving spectral-holdout performance. Image-quality metrics (LPIPS and FID) also produced mixed results. Overall, S2DR3 exhibited spectral consistency with Sentinel-2 at the aggregated scale, but these findings do not establish the physical accuracy of reconstructed 1 m details. The results underscore the need for independent validation of spectral fidelity, endmember purity, and land-cover accuracy in super-resolution applications.</p>
+                            <p>This study applies machine learning models for wildfire prediction in the Cerrado biome within São Paulo state and assessed Aboveground Biomass (AGB) as a predictor. A model was trained to estimate AGB using laser (GEDI) and optical remote sensing data. Afterwards, wildfire prediction was performed using an H3 hexagon grid with VIIRS hotspots, estimated AGB and other environmental predictors. XGBoost performed best for AGB estimation (R² = 0.501), though Random Forest was further used due to platform constraints. Missing data imputation improved wildfire prediction (AUC ~0.713). The model without AGB performed best (AUC = 0.713, F1 = 0.544), suggesting short-term environmental dynamics is more influential than biomass for fire prediction.</p>
                         </details>
                     </div>
                 </li>
-                <!-- [143] -->
-                <li class="paper" id="paper-143">
+                <!-- [59] -->
+                <li class="paper" id="paper-59">
                     <span class="time">13:45</span>
                     <div class="body">
-                        <div class="title">Calibrating a Burned Area Index for the Wide Field Imager (WFI) onboard Brazilian satellites</div>
-                        <div class="authors">Yasmin Sakadauskas Ferreira <span class="inst">(UFSCar)</span>, Alisson Cleiton de Oliveira <span class="inst">(INPE)</span>, Thales Sehn Körting <span class="inst">(INPE)</span></div>
+                        <div class="title">Multimodal Learning for Selective Logging Detection via Fusion of Sentinel-1 and Sentinel-2 Data</div>
+                        <div class="authors">Mariana Santos <span class="inst">(UnB)</span>, Pedro Freitas <span class="inst">(UnB)</span></div>
                         <details>
                             <summary>Abstract</summary>
-                            <p>Fires of anthropogenic origin are recurrent in Brazil and strongly affect the Cerrado biome. This work addresses burned area mapping in the Cerrado with the Wide Field Imager (WFI) camera family of the CBERS-4, CBERS4A, and AMAZONIA-1 satellites, which lacks a shortwave infrared (SWIR) band. The reference values of the Burned Area Index (BAI), originally calibrated for Mediterranean ecosystems, were recalibrated for the red and near-infrared (NIR) bands through an exhaustive search over seven CBERS-4/AWFI scenes, using reference masks obtained by manual vectorization of burned areas. The convergence point shifted from red = 0.10 and NIR = 0.06 to red = 0.087 and NIR = 0.076. The calibrated BAI reduced omission errors and raised the F1 score from 0.48 to 0.59 and the Intersection over Union (IoU) from 0.32 to 0.42, at the cost of a slight increase in commission errors, concentrated over water bodies and drainage networks. The calirated BAI outperforms the original one for burned area mapping in the Cerrado, although operational use still requires machine-learning classifiers and time series</p>
+                            <p>Automated monitoring of selective logging in the Brazilian Legal Amazon remains challenging because logging produces subtle, spatially heterogeneous disturbances that are difficult to distinguish from natural canopy dynamics. Although the integration of Synthetic Aperture Radar (SAR) and optical imagery is physically motivated, the relative effectiveness of different deep learning paradigms for this task is still poorly understood. This study presents a multimodal benchmark for patch-level detection of disordered selective logging using Sentinel-1 SAR and Sentinel-2 optical data. We construct an early-fusion dataset based on DETER alerts, apply hard negative mining, preserve fine spatial resolution through architectural adaptation, and enforce a polygon-based spatial split to reduce data leakage. Twelve models spanning convolutional neural networks (CNNs), Vision Transformers (ViTs), State Space Models (SSMs), and self-supervised foundation models are evaluated under a common protocol. The multimodal EfficientNet-B0 obtains the best F1-score (0.9314) and an area under the ROC curve (AUC) of 0.9800, while ShuffleNet attains the highest overall AUC among the evaluated models (0.9842). The results indicate that, for 64 × 64 remote-sensing patches, lightweight CNNs and SSM-based models can outperform ViTs and larger foundation models, offering a favorable accuracy efficiency trade-off for operational environmental monitoring.</p>
                         </details>
                     </div>
                 </li>
