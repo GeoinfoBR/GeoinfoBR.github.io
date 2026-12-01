@@ -58,6 +58,20 @@
         .card h3 { color: #003366; font-size: 17px; line-height: 1.3; margin: 4px 0 8px; }
         .card .when { color: #64748b; font-size: 14px; }
         .card .more { color: #005384; font-size: 14px; font-weight: 700; margin-top: auto; padding-top: 10px; }
+        .poster-group { background: #ecfdf5; border-top: 1px solid #e2e8f0; color: #166534; font-size: 13px;
+            font-weight: 700; letter-spacing: .4px; list-style: none; padding: 8px 20px; text-transform: uppercase; }
+        .poster-group:first-child { border-top: 0; }
+        .poster-group.pending { background: #f8fafc; color: #64748b; }
+        .poster-days { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+        .poster-days a { display: flex; flex-direction: column; border-radius: 10px; }
+        .poster-days a .when { color: #64748b; font-size: 12px; font-weight: 400; }
+        .poster-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+        .poster-nav a { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 20px; color: #1e40af;
+            font-size: 14px; font-weight: 700; padding: 6px 14px; text-decoration: none; }
+        .poster-nav a:hover { background: #dbeafe; }
+        .session { margin-bottom: 30px; scroll-margin-top: 90px; }
+        .session-header .count { color: #64748b; font-size: 16px; font-weight: 400; }
+        .session.pending .session-header { background: #f8fafc; border-top-color: #94a3b8; }
         .intro { margin-bottom: 24px; }
         .intro a { color: #005384; font-weight: 500; }
         @media (max-width: 600px) {
@@ -96,23 +110,23 @@
             <div class="day-row">
                 <span class="day">Segunda-feira, 7 de dezembro</span>
                 <div class="pills">
-                    <a href="session-1.html"><strong>Sessão 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote sensing image analysis: land use and forests</span></a>
-                    <a href="session-2.html" class="current" aria-current="page"><strong>Sessão 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote sensing image analysis: methods and applications</span></a>
+                    <a href="session-1.html"><strong>Sessão 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
+                    <a href="session-2.html" class="current" aria-current="page"><strong>Sessão 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Terça-feira, 8 de dezembro</span>
                 <div class="pills">
-                    <a href="session-3.html"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial data analysis and mining</span></a>
-                    <a href="session-4.html"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial data engineering: data cubes, services and data quality</span></a>
-                    <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban analytics and spatial inequality</span></a>
+                    <a href="session-3.html"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial Data Analysis and Mining</span></a>
+                    <a href="session-4.html"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial Data Engineering: Data Cubes, Modeling and Quality</span></a>
+                    <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban Analytics and Spatial Inequality</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Quarta-feira, 9 de dezembro</span>
                 <div class="pills">
-                    <a href="session-6.html"><strong>Sessão 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial software, plugins and web platforms</span></a>
-                    <a href="session-7.html"><strong>Sessão 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and climate studies: fire, weather and hazards</span></a>
+                    <a href="session-6.html"><strong>Sessão 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial Software, Web Platforms and Decision Support</span></a>
+                    <a href="session-7.html"><strong>Sessão 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and Climate Studies: Forecasting and Hazards</span></a>
                 </div>
             </div>
         </nav>
@@ -120,51 +134,37 @@
         <section class="session" id="session-2">
             <div class="session-header">
                 <div class="label">Sessão 2</div>
-                <h3>Remote sensing image analysis: methods and applications</h3>
+                <h3>Remote Sensing Image Analysis: Product Calibration and Validation</h3>
                 <div class="when">Segunda-feira, 7 de dezembro · 13:00 – 14:30</div>
             </div>
             <ul class="papers">
-                <!-- [18] -->
-                <li class="paper" id="paper-18">
+                <!-- [89] -->
+                <li class="paper" id="paper-89">
                     <span class="time">13:00</span>
                     <div class="body">
-                        <div class="title">Usability and User Experience Assessment of an Agricultural Application for Coffee Farming</div>
-                        <div class="authors">Luiz Rezende <span class="inst">(UNIFEI)</span>, Rodrigo Seabra <span class="inst">(UNIFEI)</span>, Vanessa Souza <span class="inst">(UNIFEI)</span>, Margarete Volpato <span class="inst">(EPAMIG)</span>, Vania Silva <span class="inst">(EPAMIG)</span>, Helena Alves <span class="inst">(Embrapa)</span></div>
+                        <div class="title">Validation of the DescrEVE Fogo Event Model Using Consolidated Burned Area Data</div>
+                        <div class="authors">Leonidas de Melo <span class="inst">(INPE)</span>, William Silva <span class="inst">(INPE)</span>, Matheus Sales <span class="inst">(INPE)</span>, Rodrigo Santana <span class="inst">(ITA)</span>, Fabrício Galende <span class="inst">(INPE)</span>, Fabiano Morelli <span class="inst">(INPE)</span>, Adilson Cunha <span class="inst">(ITA)</span></div>
                         <details>
                             <summary>Resumo</summary>
-                            <p>Driven by Agriculture 4.0, the digital transformation in agribusiness has made mobile devices essential tools in rural management. However, the effectiveness of these technologies directly depends on the quality of the interaction between the user and the interface. This work presents an evaluation of the usability and user experience (UX) of the Regador application, a decision-support system for monitoring water potential in coffee farming in the State of Minas Gerais based on remote sensing data. The methodology adopted was a case study conducted with eight volunteer participants, including producers, technicians, and researchers. Usability tests were applied with the Think Aloud protocol, a profile questionnaire, and the System Usability Scale (SUS). The results revealed that although the application has the potential to support agricultural activities, there are opportunities to improve the registration flow, navigation, and the visibility of certain commands. These findings reinforce the importance of conducting usability assessments for applications aimed at the agricultural sector, especially given the diversity of user profiles.</p>
+                            <p>DescrEVE Fogo is a methodology for modeling fire events through the spatio-temporal aggregation of point-based active fire detections (fire hotspots). This study evaluates its spatial representation using the AQ1KM burned-area product as a reference. A total of 5,512 Aqua and Terra detections were processed for the state of São Paulo in August 2024, resulting in 1,395 events, all intersecting the AQ1KM reference. The generated geometries showed 76.5% agreement with the reference (CE ), covered 62.1% of the mapped burned area (CAQ ), and achieved a Dice coefficient of 0.69. The results provide evidence of DescrEVE’s ability to model fire-event geometries spatially consistent with reference burned areas.</p>
                         </details>
                     </div>
                 </li>
-                <!-- [10] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
-                <li class="paper" id="paper-10">
-                    <span class="time">--:--</span>
+                <!-- [184] -->
+                <li class="paper" id="paper-184">
+                    <span class="time">13:15</span>
                     <div class="body">
-                        <div class="title">Anchor Compatibility in Aerial Object Detection: Model-Space Geometry, Ground Reference, and a Paired Test of Anchor Rescaling</div>
-                        <div class="authors">Luiz Gustavo Santos Veríssimo <span class="inst">(UFG)</span>, Ronaldo Martins da Costa <span class="inst">(UFG)</span></div>
+                        <div class="title">Resolution-Independent LiDAR-Derived Plant Volume for Allometric Biomass Estimation in Mangrove Saplings</div>
+                        <div class="authors">Igor Antunes <span class="inst">(OceanPact)</span>, Tin Muskardin <span class="inst">(OceanPact)</span>, Andrew Macrae <span class="inst">(UFRJ)</span>, Sylvia Alqueres <span class="inst">(OceanPact)</span>, Guilherme Machado <span class="inst">(OceanPact)</span>, Geraldo Rios <span class="inst">(OceanPact)</span>, Maria Eduarda Ferreira <span class="inst">(UFRJ)</span>, João Ricardo Vidal <span class="inst">(UFRJ)</span>, Sheila da Silva <span class="inst">(UFRJ)</span></div>
                         <details>
                             <summary>Resumo</summary>
-                            <p>Native aerial-image pixels do not describe the geometry seen by detector localization priors after preprocessing. We audit maximum raw-anchor IoU for SSD300, Faster R-CNN and RetinaNet on HERIDAL and VisDrone, and show that a deterministic scale floor s ≥ A_min√τ accounts for 98.3–100% of all sub-threshold annotations in the audited configurations. Expressed through ground sampling distance the floor becomes an acquisition requirement: a nominal 1.2 m target demands 1.23 cm per pixel, whereas HERIDAL samples at about 2 cm. We then test the remedy the diagnosis implies with a paired training study varying only the anchor scale set (three seeds per arm, deterministic evaluation verified by hash). Rescaling the smallest anchor from 31.8 to 8 model pixels does what the audit predicts: median in-training anchor overlap rises from 0.19 to 0.57, the sub-threshold rate falls from 95.3% to 19.5%, the highest-scoring detections align with the annotation size distribution, and ground-truth coverage at IoU 0.5 rises from 0.923 to 0.958. Yet AP50 falls from 0.223 to 0.084, with within-seed differences of 0.150, 0.131 and 0.135, while truncating the ranking at 100 detections per image costs the rescaled arm 17–23% of its COCO average recall against under 1% for the baseline. The observations are consistent with a limit that has shifted from geometric support to ranking: satisfying the geometric condition is necessary to reach a given raw-anchor overlap, but plainly not sufficient for good detection.</p>
+                            <p>Carbon accounting in mangrove restoration needs per-plant biomass, but destructive sampling does not scale. We derive biomass from handheld-LiDAR scans of 50 harvested Avicennia schaueriana (black mangrove) saplings. Raster descriptors are normally reported in pixel units, which ties the coefficients to one pixel size; defining a plant volume in metric units removes that dependence, avoiding a theoretical five-fold underestimation when transferring the model from a 5 mm handheld raster to a 20 mm UAV raster. A log-linear model on height and volume predicts dry mass with a coefficient of determination R²_log = 0.733 and 20.1% mean absolute percentage error (MAPE) under cross-validation, comparable to destructive field protocols.</p>
                         </details>
                     </div>
                 </li>
-                -->
-                <!-- [168] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
-                <li class="paper" id="paper-168">
-                    <span class="time">--:--</span>
-                    <div class="body">
-                        <div class="title">Individual-Level Georeferencing and Multi-temporal Growth Tracking of Mangrove Saplings from UAV-LiDAR</div>
-                        <div class="authors">Igor Antunes <span class="inst">(OceanPact)</span>, Fernando Giongo <span class="inst">(OceanPact)</span>, Geraldo Rios <span class="inst">(OceanPact)</span>, Tin Muskardin <span class="inst">(OceanPact)</span></div>
-                        <details>
-                            <summary>Resumo</summary>
-                            <p>Monitoring mangrove restoration relies on labor-intensive and time-consuming plant-by-plant field surveys in tidally constrained terrain. We present a geospatial pipeline that detects, georeferences and tracks individual saplings across repeated UAV-LiDAR surveys. Max-height rasterization reduces the cloud to a surface model, iterative thresholding localizes sparse low-stature targets without assuming canopy closure, and a density-adaptive centroid criterion keeps one persistent identifier per plant. In a controlled experiment with nine metal bars used as artificial saplings, five were driven into the ground by a tape-measured amount between two flights. The resulting height changes were estimated with an RMSE of 4.41 cm, with horizontal repeatability of 5.4 cm.</p>
-                        </details>
-                    </div>
-                </li>
-                -->
-                <!-- [183] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
+                <!-- [183] -->
                 <li class="paper" id="paper-183">
-                    <span class="time">--:--</span>
+                    <span class="time">13:30</span>
                     <div class="body">
                         <div class="title">Evaluating Spectral Fidelity in Super-Resolution Techniques</div>
                         <div class="authors">Gesiel Lopes <span class="inst">(USP)</span>, Luiz Vicente <span class="inst">(Embrapa)</span>, Luciana Spinelli <span class="inst">(Embrapa)</span></div>
@@ -174,8 +174,19 @@
                         </details>
                     </div>
                 </li>
-                -->
-                <li class="paper discussion"><span class="time">13:15 – 14:30</span><span>Discussão / Perguntas</span></li>
+                <!-- [143] -->
+                <li class="paper" id="paper-143">
+                    <span class="time">13:45</span>
+                    <div class="body">
+                        <div class="title">Calibrating a Burned Area Index for the Wide Field Imager (WFI) onboard Brazilian satellites</div>
+                        <div class="authors">Yasmin Sakadauskas Ferreira <span class="inst">(UFSCar)</span>, Alisson Cleiton de Oliveira <span class="inst">(INPE)</span>, Thales Sehn Körting <span class="inst">(INPE)</span></div>
+                        <details>
+                            <summary>Resumo</summary>
+                            <p>Fires of anthropogenic origin are recurrent in Brazil and strongly affect the Cerrado biome. This work addresses burned area mapping in the Cerrado with the Wide Field Imager (WFI) camera family of the CBERS-4, CBERS4A, and AMAZONIA-1 satellites, which lacks a shortwave infrared (SWIR) band. The reference values of the Burned Area Index (BAI), originally calibrated for Mediterranean ecosystems, were recalibrated for the red and near-infrared (NIR) bands through an exhaustive search over seven CBERS-4/AWFI scenes, using reference masks obtained by manual vectorization of burned areas. The convergence point shifted from red = 0.10 and NIR = 0.06 to red = 0.087 and NIR = 0.076. The calibrated BAI reduced omission errors and raised the F1 score from 0.48 to 0.59 and the Intersection over Union (IoU) from 0.32 to 0.42, at the cost of a slight increase in commission errors, concentrated over water bodies and drainage networks. The calirated BAI outperforms the original one for burned area mapping in the Cerrado, although operational use still requires machine-learning classifiers and time series</p>
+                        </details>
+                    </div>
+                </li>
+                <li class="paper discussion"><span class="time">14:00 – 14:30</span><span>Discussão / Perguntas</span></li>
             </ul>
         </section>
 

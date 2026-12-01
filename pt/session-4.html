@@ -58,6 +58,20 @@
         .card h3 { color: #003366; font-size: 17px; line-height: 1.3; margin: 4px 0 8px; }
         .card .when { color: #64748b; font-size: 14px; }
         .card .more { color: #005384; font-size: 14px; font-weight: 700; margin-top: auto; padding-top: 10px; }
+        .poster-group { background: #ecfdf5; border-top: 1px solid #e2e8f0; color: #166534; font-size: 13px;
+            font-weight: 700; letter-spacing: .4px; list-style: none; padding: 8px 20px; text-transform: uppercase; }
+        .poster-group:first-child { border-top: 0; }
+        .poster-group.pending { background: #f8fafc; color: #64748b; }
+        .poster-days { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+        .poster-days a { display: flex; flex-direction: column; border-radius: 10px; }
+        .poster-days a .when { color: #64748b; font-size: 12px; font-weight: 400; }
+        .poster-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+        .poster-nav a { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 20px; color: #1e40af;
+            font-size: 14px; font-weight: 700; padding: 6px 14px; text-decoration: none; }
+        .poster-nav a:hover { background: #dbeafe; }
+        .session { margin-bottom: 30px; scroll-margin-top: 90px; }
+        .session-header .count { color: #64748b; font-size: 16px; font-weight: 400; }
+        .session.pending .session-header { background: #f8fafc; border-top-color: #94a3b8; }
         .intro { margin-bottom: 24px; }
         .intro a { color: #005384; font-weight: 500; }
         @media (max-width: 600px) {
@@ -96,23 +110,23 @@
             <div class="day-row">
                 <span class="day">Segunda-feira, 7 de dezembro</span>
                 <div class="pills">
-                    <a href="session-1.html"><strong>Sessão 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote sensing image analysis: land use and forests</span></a>
-                    <a href="session-2.html"><strong>Sessão 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote sensing image analysis: methods and applications</span></a>
+                    <a href="session-1.html"><strong>Sessão 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
+                    <a href="session-2.html"><strong>Sessão 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Terça-feira, 8 de dezembro</span>
                 <div class="pills">
-                    <a href="session-3.html"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial data analysis and mining</span></a>
-                    <a href="session-4.html" class="current" aria-current="page"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial data engineering: data cubes, services and data quality</span></a>
-                    <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban analytics and spatial inequality</span></a>
+                    <a href="session-3.html"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial Data Analysis and Mining</span></a>
+                    <a href="session-4.html" class="current" aria-current="page"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial Data Engineering: Data Cubes, Modeling and Quality</span></a>
+                    <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban Analytics and Spatial Inequality</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Quarta-feira, 9 de dezembro</span>
                 <div class="pills">
-                    <a href="session-6.html"><strong>Sessão 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial software, plugins and web platforms</span></a>
-                    <a href="session-7.html"><strong>Sessão 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and climate studies: fire, weather and hazards</span></a>
+                    <a href="session-6.html"><strong>Sessão 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial Software, Web Platforms and Decision Support</span></a>
+                    <a href="session-7.html"><strong>Sessão 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and Climate Studies: Forecasting and Hazards</span></a>
                 </div>
             </div>
         </nav>
@@ -120,7 +134,7 @@
         <section class="session" id="session-4">
             <div class="session-header">
                 <div class="label">Sessão 4</div>
-                <h3>Geospatial data engineering: data cubes, services and data quality</h3>
+                <h3>Geospatial Data Engineering: Data Cubes, Modeling and Quality</h3>
                 <div class="when">Terça-feira, 8 de dezembro · 09:30 – 10:30</div>
             </div>
             <ul class="papers">
@@ -136,9 +150,9 @@
                         </details>
                     </div>
                 </li>
-                <!-- [185] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
+                <!-- [185] -->
                 <li class="paper" id="paper-185">
-                    <span class="time">--:--</span>
+                    <span class="time">09:45</span>
                     <div class="body">
                         <div class="title">Spatiotemporal Primitives for OMT-G Geo-Objects: Conceptual Modeling and Database Mapping</div>
                         <div class="authors">Fernanda Ramalho <span class="inst">(UFMG)</span>, Clodoveu Davis <span class="inst">(UFMG)</span></div>
@@ -148,23 +162,21 @@
                         </details>
                     </div>
                 </li>
-                -->
-                <!-- [111] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
-                <li class="paper" id="paper-111">
-                    <span class="time">--:--</span>
+                <!-- [46] -->
+                <li class="paper" id="paper-46">
+                    <span class="time">10:00</span>
                     <div class="body">
-                        <div class="title">Processing Framework for the Compatibility of Multisource Remote Sensing-Based Land Use and Land Cover Data for Agriculture Area Mapping on a Large Scale in Brazil</div>
-                        <div class="authors">Priscilla dos Santos <span class="inst">(INPE)</span>, Marcos Adami <span class="inst">(INPE)</span>, Igor da Silva <span class="inst">(Independent Researcher)</span>, Victor Prudente <span class="inst">(University of Michigan)</span>, Júlio Esquerdo <span class="inst">(Embrapa Digital Agriculture)</span>, Thales Korting <span class="inst">(INPE)</span>, Maria Isabel Escada <span class="inst">(INPE)</span></div>
+                        <div class="title">An Architecture with Intrinsic Indicators and LLMs for Fitness-for-Use Quality Assessment of VGI Data</div>
+                        <div class="authors">João Paulo Clarindo Santos <span class="inst">(USP)</span>, Cristina Aguiar <span class="inst">(USP)</span></div>
                         <details>
                             <summary>Resumo</summary>
-                            <p>The dissemination of remote sensing data has driven the emergence of diverse multi-scale Land Use and Land Cover (LULC) mappings. However, differences in the classification&#x27;s processes hinder map interoperability, compromising spatiotemporal reliability of land trajectory analyses and estimates. This challenge is critical in Brazil&#x27;s heterogeneous and complex landscape, where a mapping baseline protocol is essential for accurate national statistics and for meeting environmental commitments. This study introduces a processing framework integrating five remote sensing-based LULC datasets to produce harmonized Brazilian agricultural maps to support future agricultural area estimates.</p>
+                            <p>Reference data for assessing the quality of Volunteered Geographic Information (VGI) are often unavailable. We present an architecture and guidelines for the fitness-for-use assessment of VGI that weight intrinsic, spatial, and semantic indicators according to user requirements, with the semantic indicators obtained from rules and Large Language Models (LLMs). In a case study with 37,953 OpenStreetMap buildings in Curitiba, Brazil, we found that global comparisons miss half of the local area anomalies, that rules must decide cases without evidence, that the LLM assesses the coherence of the tags rather than their correspondence with reality, and that essential indicators must complement the weighted mean.</p>
                         </details>
                     </div>
                 </li>
-                -->
                 <!-- [130] -->
                 <li class="paper" id="paper-130">
-                    <span class="time">09:45</span>
+                    <span class="time">10:15</span>
                     <div class="body">
                         <div class="title">Improving the WTSS Python Client: Evolutionary Maintenance and a Monthly NDVI Composite Case Study</div>
                         <div class="authors">Suellen de Almeida <span class="inst">(ITA)</span>, Rennan Marujo <span class="inst">(INPE)</span>, Karla Fook <span class="inst">(ITA)</span></div>
@@ -174,7 +186,6 @@
                         </details>
                     </div>
                 </li>
-                <li class="paper discussion"><span class="time">10:00 – 10:30</span><span>Discussão / Perguntas</span></li>
             </ul>
         </section>
 
