@@ -34,6 +34,7 @@
         <p><strong>Pôsteres:</strong> os pôsteres devem ter 90 cm x 1,0 a 1,2 m.</p>
 
         <p>📄 <a href="sessions.html" style="color:#005384; font-weight:700;">Veja as apresentações orais de cada sessão</a> (ou clique em uma sessão na programação abaixo).</p>
+        <p>🖼️ <a href="posters.html" style="color:#005384; font-weight:700;">Veja os pôsteres</a>.</p>
 
         <object id="programSvg" type="image/svg+xml" data="../programacao-geoinfo-2026.svg" aria-label="Programação do GEOINFO 2026" style="width:100%; height:auto; aspect-ratio:1200/1370; display:block; margin-top:20px;">
             <img src="../programacao-geoinfo-2026.svg" alt="Programação do GEOINFO 2026" style="width:100%; height:auto; display:block;">
@@ -51,15 +52,18 @@
             function localizeLinks() {
                 var doc = obj.contentDocument;
                 if (!doc) return;
-                doc.querySelectorAll("a.session-link").forEach(function (a) {
+                doc.querySelectorAll("a.session-link, a.poster-link").forEach(function (a) {
                     var href = a.getAttribute("href") || "";
-                    if (/^session/.test(href)) {
+                    if (/^(session|posters)/.test(href)) {
                         a.setAttribute("href", "pt/" + href);
                         a.setAttributeNS(XLINK, "xlink:href", "pt/" + href);
                     }
                 });
                 doc.querySelectorAll("a.session-link text[id^='more']").forEach(function (t) {
                     t.textContent = "Ver trabalhos ›";
+                });
+                doc.querySelectorAll("a.poster-link text[id^='more']").forEach(function (t) {
+                    t.textContent = "Ver pôsteres ›";
                 });
             }
             obj.addEventListener("load", localizeLinks);

@@ -58,6 +58,20 @@
         .card h3 { color: #003366; font-size: 17px; line-height: 1.3; margin: 4px 0 8px; }
         .card .when { color: #64748b; font-size: 14px; }
         .card .more { color: #005384; font-size: 14px; font-weight: 700; margin-top: auto; padding-top: 10px; }
+        .poster-group { background: #ecfdf5; border-top: 1px solid #e2e8f0; color: #166534; font-size: 13px;
+            font-weight: 700; letter-spacing: .4px; list-style: none; padding: 8px 20px; text-transform: uppercase; }
+        .poster-group:first-child { border-top: 0; }
+        .poster-group.pending { background: #f8fafc; color: #64748b; }
+        .poster-days { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+        .poster-days a { display: flex; flex-direction: column; border-radius: 10px; }
+        .poster-days a .when { color: #64748b; font-size: 12px; font-weight: 400; }
+        .poster-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+        .poster-nav a { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 20px; color: #1e40af;
+            font-size: 14px; font-weight: 700; padding: 6px 14px; text-decoration: none; }
+        .poster-nav a:hover { background: #dbeafe; }
+        .session { margin-bottom: 30px; scroll-margin-top: 90px; }
+        .session-header .count { color: #64748b; font-size: 16px; font-weight: 400; }
+        .session.pending .session-header { background: #f8fafc; border-top-color: #94a3b8; }
         .intro { margin-bottom: 24px; }
         .intro a { color: #005384; font-weight: 500; }
         @media (max-width: 600px) {
@@ -96,23 +110,23 @@
             <div class="day-row">
                 <span class="day">Segunda-feira, 7 de dezembro</span>
                 <div class="pills">
-                    <a href="session-1.html"><strong>Sessão 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote sensing image analysis: land use and forests</span></a>
-                    <a href="session-2.html"><strong>Sessão 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote sensing image analysis: methods and applications</span></a>
+                    <a href="session-1.html"><strong>Sessão 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
+                    <a href="session-2.html"><strong>Sessão 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Terça-feira, 8 de dezembro</span>
                 <div class="pills">
-                    <a href="session-3.html"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial data analysis and mining</span></a>
-                    <a href="session-4.html"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial data engineering: data cubes, services and data quality</span></a>
-                    <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban analytics and spatial inequality</span></a>
+                    <a href="session-3.html"><strong>Sessão 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial Data Analysis and Mining</span></a>
+                    <a href="session-4.html"><strong>Sessão 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial Data Engineering: Data Cubes, Modeling and Quality</span></a>
+                    <a href="session-5.html"><strong>Sessão 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban Analytics and Spatial Inequality</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Quarta-feira, 9 de dezembro</span>
                 <div class="pills">
-                    <a href="session-6.html"><strong>Sessão 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial software, plugins and web platforms</span></a>
-                    <a href="session-7.html" class="current" aria-current="page"><strong>Sessão 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and climate studies: fire, weather and hazards</span></a>
+                    <a href="session-6.html"><strong>Sessão 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial Software, Web Platforms and Decision Support</span></a>
+                    <a href="session-7.html" class="current" aria-current="page"><strong>Sessão 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and Climate Studies: Forecasting and Hazards</span></a>
                 </div>
             </div>
         </nav>
@@ -120,51 +134,37 @@
         <section class="session" id="session-7">
             <div class="session-header">
                 <div class="label">Sessão 7</div>
-                <h3>Environmental and climate studies: fire, weather and hazards</h3>
+                <h3>Environmental and Climate Studies: Forecasting and Hazards</h3>
                 <div class="when">Quarta-feira, 9 de dezembro · 09:30 – 10:30</div>
             </div>
             <ul class="papers">
-                <!-- [89] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
-                <li class="paper" id="paper-89">
-                    <span class="time">--:--</span>
-                    <div class="body">
-                        <div class="title">Validation of the DescrEVE Fogo Event Model Using Consolidated Burned Area Data</div>
-                        <div class="authors">Leonidas de Melo <span class="inst">(INPE)</span>, William Silva <span class="inst">(INPE)</span>, Matheus Sales <span class="inst">(INPE)</span>, Rodrigo Santana <span class="inst">(ITA)</span>, Fabrício Galende <span class="inst">(INPE)</span>, Fabiano Morelli <span class="inst">(INPE)</span>, Adilson Cunha <span class="inst">(ITA)</span></div>
-                        <details>
-                            <summary>Resumo</summary>
-                            <p>DescrEVE Fogo is a methodology for modeling fire events through the spatio-temporal aggregation of point-based active fire detections (fire hotspots). This study evaluates its spatial representation using the AQ1KM burned-area product as a reference. A total of 5,512 Aqua and Terra detections were processed for the state of São Paulo in August 2024, resulting in 1,395 events, all intersecting the AQ1KM reference. The generated geometries showed 76.5% agreement with the reference (CE ), covered 62.1% of the mapped burned area (CAQ ), and achieved a Dice coefficient of 0.69. The results provide evidence of DescrEVE’s ability to model fire-event geometries spatially consistent with reference burned areas.</p>
-                        </details>
-                    </div>
-                </li>
-                -->
-                <!-- [143] -->
-                <li class="paper" id="paper-143">
+                <!-- [56] -->
+                <li class="paper" id="paper-56">
                     <span class="time">09:30</span>
                     <div class="body">
-                        <div class="title">Calibrating a Burned Area Index for the Wide Field Imager (WFI) onboard Brazilian satellites</div>
-                        <div class="authors">Yasmin Sakadauskas Ferreira <span class="inst">(UFSCar)</span>, Alisson Cleiton de Oliveira <span class="inst">(INPE)</span>, Thales Sehn Körting <span class="inst">(INPE)</span></div>
+                        <div class="title">Residual Correction of Monthly Precipitation Forecasts over South America</div>
+                        <div class="authors">Ranulfo Neto <span class="inst">(UFLA)</span>, Denilson Pereira <span class="inst">(UFLA)</span>, Márcio Leme <span class="inst">(UFLA)</span></div>
                         <details>
                             <summary>Resumo</summary>
-                            <p>Fires of anthropogenic origin are recurrent in Brazil and strongly affect the Cerrado biome. This work addresses burned area mapping in the Cerrado with the Wide Field Imager (WFI) camera family of the CBERS-4, CBERS4A, and AMAZONIA-1 satellites, which lacks a shortwave infrared (SWIR) band. The reference values of the Burned Area Index (BAI), originally calibrated for Mediterranean ecosystems, were recalibrated for the red and near-infrared (NIR) bands through an exhaustive search over seven CBERS-4/AWFI scenes, using reference masks obtained by manual vectorization of burned areas. The convergence point shifted from red = 0.10 and NIR = 0.06 to red = 0.087 and NIR = 0.076. The calibrated BAI reduced omission errors and raised the F1 score from 0.48 to 0.59 and the Intersection over Union (IoU) from 0.32 to 0.42, at the cost of a slight increase in commission errors, concentrated over water bodies and drainage networks. The calirated BAI outperforms the original one for burned area mapping in the Cerrado, although operational use still requires machine-learning classifiers and time series</p>
+                            <p>We evaluate residual LightGBM correction of monthly precipitation forecasts over South America against ERA5. A direct LightGBM control receives identical predictors, training samples and settings, including climatologically adjusted SEAS5 and partial-month GEFS forecasts. In the 2023–2024 temporal validation, residual correction reduces full-grid RMSE from 1.7024 to 1.6361 mm/day (3.9%) and area-weighted land RMSE from 2.0778 to 1.9047 mm/day (8.3%). Paired temporal bootstrap intervals support both reductions. Spatial and monthly diagnostics characterize geographically uneven gains under this controlled training procedure.</p>
                         </details>
                     </div>
                 </li>
-                <!-- [188] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
-                <li class="paper" id="paper-188">
-                    <span class="time">--:--</span>
+                <!-- [165] -->
+                <li class="paper" id="paper-165">
+                    <span class="time">09:45</span>
                     <div class="body">
-                        <div class="title">Machine Learning Flood Risk Assessment at Street Level: A Graph Embedding Approach in the Tamanduatei River Watershed</div>
-                        <div class="authors">André Sousa <span class="inst">(INPE)</span></div>
+                        <div class="title">Automated Pipeline for Generating and Analyzing Tropical Cyclone Graphs Based on ERA5 Data</div>
+                        <div class="authors">Vinicius Oliveira <span class="inst">(UFOP)</span>, Aurelienne Jorge <span class="inst">(INPE)</span>, Vander Freitas <span class="inst">(UFOP)</span></div>
                         <details>
                             <summary>Resumo</summary>
-                            <p>Urban flooding threatens infrastructure and public safety, yet conventional hydrological models are computationally demanding and rarely resolve individual streets. This paper presents a graph machine learning model for street-level flood susceptibility in the Tamanduateí River Watershed, São Paulo. Street segments form a road-network graph enriched with Node2Vec embeddings and terrain features (Topographic Wetness Index, slope, distance to river). A CatBoost classifier, trained with spatial cross-validation to limit data leakage, achieves a ROC AUC of 0.69 on an unseen microbasin.</p>
+                            <p>Tropical cyclones are destructive extreme weather events whose dynamics can be investigated using climate networks. However, the limited availability of reusable computational tools hinders the reproducibility and extension of existing analyses. This study presents an automated, parameterizable, and publicly available pipeline for generating and analyzing functional climate networks from mean sea-level pressure (MSLP) data from the ERA5 reanalysis. The pipeline integrates data acquisition, preprocessing, network construction, metric computation, boundary-effect correction, and visualization. Its applicability was evaluated on eight tropical cyclones in the North Indian Ocean and Hurricane Irma in the North Atlantic. The spatial distributions of node degree, mean geographical distance, and local clustering coefficient exhibited patterns consistent with cyclone tracks and previously reported findings, demonstrating the pipeline&#x27;s ability to reproduce and extend existing analyses across different events and regions. Quantitative analysis showed that the mean clustering coefficient provided the strongest separation between cyclone and non-cyclone networks (Cohen&#x27;s d = 1.09), followed by mean degree (d = 0.61) and mean geographical distance (d = 0.11). These findings highlight local clustering as a promising feature for characterizing cyclone-related patterns. The proposed pipeline provides a reproducible framework for systematic climate network analysis and supports future research into the quantitative characterization and detection of tropical cyclones.</p>
                         </details>
                     </div>
                 </li>
-                -->
                 <!-- [92] -->
                 <li class="paper" id="paper-92">
-                    <span class="time">09:45</span>
+                    <span class="time">10:00</span>
                     <div class="body">
                         <div class="title">A GeoAI Framework for Monthly Wind Speed Prediction over the Paraná Basin</div>
                         <div class="authors">João Eliakin Oliveira <span class="inst">(Itaipu Parquetec)</span>, Geronimo Lemos <span class="inst">(INPE)</span>, Marilia Shimizu <span class="inst">(INPE)</span>, Gilvan Sampaio <span class="inst">(INPE)</span></div>
@@ -174,7 +174,18 @@
                         </details>
                     </div>
                 </li>
-                <li class="paper discussion"><span class="time">10:00 – 10:30</span><span>Discussão / Perguntas</span></li>
+                <!-- [188] -->
+                <li class="paper" id="paper-188">
+                    <span class="time">10:15</span>
+                    <div class="body">
+                        <div class="title">Machine Learning Flood Risk Assessment at Street Level: A Graph Embedding Approach in the Tamanduatei River Watershed</div>
+                        <div class="authors">André Sousa <span class="inst">(INPE)</span></div>
+                        <details>
+                            <summary>Resumo</summary>
+                            <p>Urban flooding threatens infrastructure and public safety, yet conventional hydrological models are computationally demanding and rarely resolve individual streets. This paper presents a graph machine learning model for street-level flood susceptibility in the Tamanduateí River Watershed, São Paulo. Street segments form a road-network graph enriched with Node2Vec embeddings and terrain features (Topographic Wetness Index, slope, distance to river). A CatBoost classifier, trained with spatial cross-validation to limit data leakage, achieves a ROC AUC of 0.69 on an unseen microbasin.</p>
+                        </details>
+                    </div>
+                </li>
             </ul>
         </section>
 

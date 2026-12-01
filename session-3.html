@@ -58,6 +58,20 @@
         .card h3 { color: #003366; font-size: 17px; line-height: 1.3; margin: 4px 0 8px; }
         .card .when { color: #64748b; font-size: 14px; }
         .card .more { color: #005384; font-size: 14px; font-weight: 700; margin-top: auto; padding-top: 10px; }
+        .poster-group { background: #ecfdf5; border-top: 1px solid #e2e8f0; color: #166534; font-size: 13px;
+            font-weight: 700; letter-spacing: .4px; list-style: none; padding: 8px 20px; text-transform: uppercase; }
+        .poster-group:first-child { border-top: 0; }
+        .poster-group.pending { background: #f8fafc; color: #64748b; }
+        .poster-days { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+        .poster-days a { display: flex; flex-direction: column; border-radius: 10px; }
+        .poster-days a .when { color: #64748b; font-size: 12px; font-weight: 400; }
+        .poster-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+        .poster-nav a { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 20px; color: #1e40af;
+            font-size: 14px; font-weight: 700; padding: 6px 14px; text-decoration: none; }
+        .poster-nav a:hover { background: #dbeafe; }
+        .session { margin-bottom: 30px; scroll-margin-top: 90px; }
+        .session-header .count { color: #64748b; font-size: 16px; font-weight: 400; }
+        .session.pending .session-header { background: #f8fafc; border-top-color: #94a3b8; }
         .intro { margin-bottom: 24px; }
         .intro a { color: #005384; font-weight: 500; }
         @media (max-width: 600px) {
@@ -96,23 +110,23 @@
             <div class="day-row">
                 <span class="day">Monday, December 7</span>
                 <div class="pills">
-                    <a href="session-1.html"><strong>Session 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote sensing image analysis: land use and forests</span></a>
-                    <a href="session-2.html"><strong>Session 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote sensing image analysis: methods and applications</span></a>
+                    <a href="session-1.html"><strong>Session 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
+                    <a href="session-2.html"><strong>Session 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Tuesday, December 8</span>
                 <div class="pills">
-                    <a href="session-3.html" class="current" aria-current="page"><strong>Session 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial data analysis and mining</span></a>
-                    <a href="session-4.html"><strong>Session 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial data engineering: data cubes, services and data quality</span></a>
-                    <a href="session-5.html"><strong>Session 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban analytics and spatial inequality</span></a>
+                    <a href="session-3.html" class="current" aria-current="page"><strong>Session 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial Data Analysis and Mining</span></a>
+                    <a href="session-4.html"><strong>Session 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial Data Engineering: Data Cubes, Modeling and Quality</span></a>
+                    <a href="session-5.html"><strong>Session 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban Analytics and Spatial Inequality</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Wednesday, December 9</span>
                 <div class="pills">
-                    <a href="session-6.html"><strong>Session 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial software, plugins and web platforms</span></a>
-                    <a href="session-7.html"><strong>Session 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and climate studies: fire, weather and hazards</span></a>
+                    <a href="session-6.html"><strong>Session 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial Software, Web Platforms and Decision Support</span></a>
+                    <a href="session-7.html"><strong>Session 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and Climate Studies: Forecasting and Hazards</span></a>
                 </div>
             </div>
         </nav>
@@ -120,7 +134,7 @@
         <section class="session" id="session-3">
             <div class="session-header">
                 <div class="label">Session 3</div>
-                <h3>Geospatial data analysis and mining</h3>
+                <h3>Geospatial Data Analysis and Mining</h3>
                 <div class="when">Tuesday, December 8 · 08:00 – 09:30</div>
             </div>
             <ul class="papers">
@@ -141,7 +155,7 @@
                     <span class="time">08:15</span>
                     <div class="body">
                         <div class="title">Análise espaço-temporal e reprodutível da regularidade operacional do BRT do Rio de Janeiro a partir de dados GPS</div>
-                        <div class="authors">Ariel Cantarino <span class="inst">(IME)</span></div>
+                        <div class="authors">Ariel Cantarino <span class="inst">(IME)</span>, Orivalde Soares <span class="inst">(IME)</span></div>
                         <details>
                             <summary>Abstract</summary>
                             <p>Este estudo analisa a regularidade operacional do sistema BRT do Rio de Janeiro por meio de registros de posicionamento veicular obtidos em 22 de setembro de 2026. A partir de 114.776 posições válidas, referentes a 611 veículos e 33 linhas, foram reconstruídas 2.160 instâncias de viagem, das quais 991 atenderam aos critérios de completude estabelecidos. A análise identificou 1.382 partidas e 1.317 intervalos consecutivos, permitindo examinar a dispersão dos intervalos e a variabilidade dos tempos de percurso. O coeficiente de variação mediano dos intervalos foi de 0,560, enquanto o dos tempos de percurso foi de 0,077. Os resultados demonstram o potencial dos dados GPS para caracterizar a operação observada, embora as estimativas dependam da cobertura temporal e dos critérios de inferência espacial adotados.</p>

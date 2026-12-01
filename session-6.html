@@ -58,6 +58,20 @@
         .card h3 { color: #003366; font-size: 17px; line-height: 1.3; margin: 4px 0 8px; }
         .card .when { color: #64748b; font-size: 14px; }
         .card .more { color: #005384; font-size: 14px; font-weight: 700; margin-top: auto; padding-top: 10px; }
+        .poster-group { background: #ecfdf5; border-top: 1px solid #e2e8f0; color: #166534; font-size: 13px;
+            font-weight: 700; letter-spacing: .4px; list-style: none; padding: 8px 20px; text-transform: uppercase; }
+        .poster-group:first-child { border-top: 0; }
+        .poster-group.pending { background: #f8fafc; color: #64748b; }
+        .poster-days { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+        .poster-days a { display: flex; flex-direction: column; border-radius: 10px; }
+        .poster-days a .when { color: #64748b; font-size: 12px; font-weight: 400; }
+        .poster-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+        .poster-nav a { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 20px; color: #1e40af;
+            font-size: 14px; font-weight: 700; padding: 6px 14px; text-decoration: none; }
+        .poster-nav a:hover { background: #dbeafe; }
+        .session { margin-bottom: 30px; scroll-margin-top: 90px; }
+        .session-header .count { color: #64748b; font-size: 16px; font-weight: 400; }
+        .session.pending .session-header { background: #f8fafc; border-top-color: #94a3b8; }
         .intro { margin-bottom: 24px; }
         .intro a { color: #005384; font-weight: 500; }
         @media (max-width: 600px) {
@@ -96,23 +110,23 @@
             <div class="day-row">
                 <span class="day">Monday, December 7</span>
                 <div class="pills">
-                    <a href="session-1.html"><strong>Session 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote sensing image analysis: land use and forests</span></a>
-                    <a href="session-2.html"><strong>Session 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote sensing image analysis: methods and applications</span></a>
+                    <a href="session-1.html"><strong>Session 1 <span class="when">· 11:00 – 12:00</span></strong><span class="theme">Remote Sensing Image Analysis: Land Cover, Forests and Fire</span></a>
+                    <a href="session-2.html"><strong>Session 2 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Remote Sensing Image Analysis: Product Calibration and Validation</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Tuesday, December 8</span>
                 <div class="pills">
-                    <a href="session-3.html"><strong>Session 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial data analysis and mining</span></a>
-                    <a href="session-4.html"><strong>Session 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial data engineering: data cubes, services and data quality</span></a>
-                    <a href="session-5.html"><strong>Session 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban analytics and spatial inequality</span></a>
+                    <a href="session-3.html"><strong>Session 3 <span class="when">· 08:00 – 09:30</span></strong><span class="theme">Geospatial Data Analysis and Mining</span></a>
+                    <a href="session-4.html"><strong>Session 4 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Geospatial Data Engineering: Data Cubes, Modeling and Quality</span></a>
+                    <a href="session-5.html"><strong>Session 5 <span class="when">· 13:00 – 14:30</span></strong><span class="theme">Urban Analytics and Spatial Inequality</span></a>
                 </div>
             </div>
             <div class="day-row">
                 <span class="day">Wednesday, December 9</span>
                 <div class="pills">
-                    <a href="session-6.html" class="current" aria-current="page"><strong>Session 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial software, plugins and web platforms</span></a>
-                    <a href="session-7.html"><strong>Session 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and climate studies: fire, weather and hazards</span></a>
+                    <a href="session-6.html" class="current" aria-current="page"><strong>Session 6 <span class="when">· 08:00 – 09:10</span></strong><span class="theme">Geospatial Software, Web Platforms and Decision Support</span></a>
+                    <a href="session-7.html"><strong>Session 7 <span class="when">· 09:30 – 10:30</span></strong><span class="theme">Environmental and Climate Studies: Forecasting and Hazards</span></a>
                 </div>
             </div>
         </nav>
@@ -120,7 +134,7 @@
         <section class="session" id="session-6">
             <div class="session-header">
                 <div class="label">Session 6</div>
-                <h3>Geospatial software, plugins and web platforms</h3>
+                <h3>Geospatial Software, Web Platforms and Decision Support</h3>
                 <div class="when">Wednesday, December 9 · 08:00 – 09:10</div>
             </div>
             <ul class="papers">
@@ -136,9 +150,21 @@
                         </details>
                     </div>
                 </li>
+                <!-- [18] -->
+                <li class="paper" id="paper-18">
+                    <span class="time">08:15</span>
+                    <div class="body">
+                        <div class="title">Usability and User Experience Assessment of an Agricultural Application for Coffee Farming</div>
+                        <div class="authors">Luiz Rezende <span class="inst">(UNIFEI)</span>, Rodrigo Seabra <span class="inst">(UNIFEI)</span>, Vanessa Souza <span class="inst">(UNIFEI)</span>, Margarete Volpato <span class="inst">(EPAMIG)</span>, Vania Silva <span class="inst">(EPAMIG)</span>, Helena Alves <span class="inst">(Embrapa)</span></div>
+                        <details>
+                            <summary>Abstract</summary>
+                            <p>Driven by Agriculture 4.0, the digital transformation in agribusiness has made mobile devices essential tools in rural management. However, the effectiveness of these technologies directly depends on the quality of the interaction between the user and the interface. This work presents an evaluation of the usability and user experience (UX) of the Regador application, a decision-support system for monitoring water potential in coffee farming in the State of Minas Gerais based on remote sensing data. The methodology adopted was a case study conducted with eight volunteer participants, including producers, technicians, and researchers. Usability tests were applied with the Think Aloud protocol, a profile questionnaire, and the System Usability Scale (SUS). The results revealed that although the application has the potential to support agricultural activities, there are opportunities to improve the registration flow, navigation, and the visibility of certain commands. These findings reinforce the importance of conducting usability assessments for applications aimed at the agricultural sector, especially given the diversity of user profiles.</p>
+                        </details>
+                    </div>
+                </li>
                 <!-- [128] -->
                 <li class="paper" id="paper-128">
-                    <span class="time">08:15</span>
+                    <span class="time">08:30</span>
                     <div class="body">
                         <div class="title">Bringing Google Earth Engine to Decision-Makers: A Web Architecture Applied to Water-Use Regulation</div>
                         <div class="authors">Luiz Lustosa Pascoal <span class="inst">(UFG)</span>, Hugo do Nascimento Bendini <span class="inst">(UNESP)</span>, Leila Maria Garcia Fonseca <span class="inst">(INPE)</span>, Caio Augusto Bertolini <span class="inst">(INPE)</span>, Daniel Assumpção Costa Ferreira <span class="inst">(ANA)</span>, Tharles de Sousa Andrade <span class="inst">(UFG)</span>, Thiago Henriques Fontenelle <span class="inst">(ANA)</span>, Ravi Fernandes Mariano <span class="inst">(INPE)</span>, Morris Scherer-Warren <span class="inst">(ANA)</span>, Renato Gomes Silvério <span class="inst">(UFG)</span>, Bruno Collischonn <span class="inst">(ANA)</span>, Pedro Lacerda Santos <span class="inst">(INPE)</span>, Wagner Silva <span class="inst">(ANA)</span></div>
@@ -148,22 +174,9 @@
                         </details>
                     </div>
                 </li>
-                <!-- [141] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
-                <li class="paper" id="paper-141">
-                    <span class="time">--:--</span>
-                    <div class="body">
-                        <div class="title">Who reaches the meeting point before the wave? An open spatial decision support workflow for tailings-dam self-rescue zones</div>
-                        <div class="authors">Pedro Henrique Reis <span class="inst">(FEAMIG)</span>, Giovana Silva <span class="inst">(UFMG)</span></div>
-                        <details>
-                            <summary>Abstract</summary>
-                            <p>In the self-rescue zones (ZAS) downstream of Brazilian dams, residents must walk to meeting points before the flood wave arrives. We propose an open spatial decision support workflow that checks this for each address from public data only and test it against the emergency plan of AngloGold Ashanti for the Queiroz tailings-dam complex (Nova Lima, Minas Gerais), reconstructing escape routes on the street network. With a 3-minute warning delay, 7% to 11% of residents, depending on mobility, would not reach safety, and 16% to 33% if limited to the meeting points the plan assigns to the ZAS. A tenth of the street links accounts for 72% of the delay caused by blockages. As half or more of those left behind cannot leave the flood extent, faster warning recovers 2.4 times more people than five new points.</p>
-                        </details>
-                    </div>
-                </li>
-                -->
-                <!-- [40] HIDDEN FOR NOW (time is assigned when the paper is enabled in the generator)
+                <!-- [40] -->
                 <li class="paper" id="paper-40">
-                    <span class="time">--:--</span>
+                    <span class="time">08:45</span>
                     <div class="body">
                         <div class="title">AgroTag Kriging: A web tool for automatic ordinary kriging</div>
                         <div class="authors">Gesiel Lopes <span class="inst">(USP)</span>, Amanda Rodrigues <span class="inst">(Embrapa)</span>, Samuel Roggia <span class="inst">(Embrapa)</span>, Luciana Spinelli-Araujo <span class="inst">(Embrapa)</span>, Luiz Eduardo Vicente <span class="inst">(Embrapa)</span></div>
@@ -173,8 +186,7 @@
                         </details>
                     </div>
                 </li>
-                -->
-                <li class="paper discussion"><span class="time">08:30 – 09:10</span><span>Discussion / Q&amp;A</span></li>
+                <li class="paper discussion"><span class="time">09:00 – 09:10</span><span>Discussion / Q&amp;A</span></li>
             </ul>
         </section>
 
