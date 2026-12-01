@@ -314,9 +314,9 @@
            x="16"
            y="955"
            style="font-size: 11.5px; font-weight: 600; fill: #115e59;"
-           id="text654">QGIS Plugin Development</text><text x="16" y="974" style="font-size: 11.5px; font-weight: 400; fill: #115e59; text-anchor: start;" id="upd1">Leandro França</text><text
+           id="text654">QGIS Plugin Development</text><text x="16" y="974" style="font-size: 11.5px; font-weight: 400; fill: #115e59; text-anchor: start;" id="upd1">Leandro França</text><text x="16" y="992" style="font-size: 10px; font-weight: 500; fill: #64748b; text-anchor: start;" id="loc-ws1">(LABGEO)</text><text
            x="16"
-           y="996"
+           y="1014"
            style="font-size: 11px; font-weight: 500; fill: #64748b;"
            id="text656">16:50 - 18:20</text></g></g><!-- ================= DAY 2 ================= --><g
        transform="translate(470, 0)"
@@ -389,9 +389,9 @@
            x="16"
            y="959"
            style="font-size: 10.5px; font-weight: 600; fill: #115e59;"
-           id="text737">Analysis of Images</text><text
+           id="text737">Analysis of Images</text><text x="16" y="975" style="font-size: 10px; font-weight: 500; fill: #64748b; text-anchor: start;" id="loc-ws2">(LABGEO)</text><text
            x="16"
-           y="977"
+           y="997"
            style="font-size: 11px; font-weight: 500; fill: #64748b;"
            id="text736">16:50 - 18:20</text></g></g><!-- ================= DAY 3 ================= --><g
        transform="translate(820, 0)"
@@ -430,7 +430,7 @@
            y="522"
            style="font-size: 15px; font-weight: 700; fill: #c2410c;"
            id="text792">Lunch Break</text><text x="16" y="542" style="font-size: 11px; font-weight: 500; fill: #64748b; text-anchor: start;" id="upd6">12:30 - 13:30</text></g><g
-         id="g812"><rect x="0" y="572" width="168" height="329" rx="8" ry="8" style="fill: #f0fdfa; stroke: #99f6e4; stroke-width: 1.5px;" id="gen74" /><text x="12" y="596" style="font-size: 13px; font-weight: 700; fill: #0f766e; text-anchor: start;" id="gen75">QGIS Meeting</text><text x="12" y="616" style="font-size: 11.5px; font-weight: 600; fill: #115e59; text-anchor: start;" id="gen76">Plugins &amp; Developers</text><text x="12" y="635" style="font-size: 10px; font-weight: 500; fill: #64748b; text-anchor: start;" id="gen77">(LABGEO)</text><text x="12" y="655" style="font-size: 11px; font-weight: 500; fill: #64748b; text-anchor: start;" id="gen81">13:30 - 16:50</text></g><g
+         id="g812"><rect x="0" y="572" width="168" height="329" rx="8" ry="8" style="fill: #f0fdfa; stroke: #99f6e4; stroke-width: 1.5px;" id="gen74" /><text x="12" y="596" style="font-size: 13px; font-weight: 700; fill: #0f766e; text-anchor: start;" id="gen75">QGIS Meeting</text><text x="12" y="616" style="font-size: 11.5px; font-weight: 600; fill: #115e59; text-anchor: start;" id="gen76">Plugins &amp; Developers</text><text x="12" y="635" style="font-size: 10px; font-weight: 500; fill: #64748b; text-anchor: start;" id="gen77">(IAI Auditorium)</text><text x="12" y="655" style="font-size: 11px; font-weight: 500; fill: #64748b; text-anchor: start;" id="gen81">13:30 - 16:50</text></g><g
          id="gTorchGeoWS"><rect x="172" y="572" width="168" height="329" rx="8" ry="8" style="fill: #f0fdfa; stroke: #99f6e4; stroke-width: 1.5px;" id="gen82" /><text x="184" y="596" style="font-size: 13px; font-weight: 700; fill: #0f766e; text-anchor: start;" id="gen83">Workshop TorchGeo</text><text x="184" y="616" style="font-size: 11.5px; font-weight: 600; fill: #115e59; text-anchor: start;" id="gen84">Adam Stewart</text><text x="184" y="635" style="font-size: 10px; font-weight: 500; fill: #64748b; text-anchor: start;" id="upd7">(LIT Auditorium)</text><text x="184" y="655" style="font-size: 11px; font-weight: 500; fill: #64748b; text-anchor: start;" id="gen85">13:30 - 16:50</text></g><g
          id="g840"><rect
            x="0"
